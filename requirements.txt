@@ -1,0 +1,9 @@
+transformers
+torch
+accelerate
+rouge-score
+pandas
+nltk
+spacy
+tqdm
+re
